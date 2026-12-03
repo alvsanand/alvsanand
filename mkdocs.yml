@@ -1,5 +1,5 @@
 site_name: alvsanand.com
-site_url: https://alvsanand.com
+site_url: https://www.alvsanand.com
 site_author: Alvaro Santos Andres
 site_description: >-
   This is the personal blog of Alvaro Santos
@@ -45,6 +45,15 @@ plugins:
   - macros:
       include_dir: .
   - glightbox
+  - social:
+      cards: true
+  - rss:
+      match_path: "blog/posts/.*"
+      date_from_meta:
+        as_creation: date
+        as_update: date
+      categories:
+        - categories
 
 # Page tree
 nav:
