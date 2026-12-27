@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {% set page_title = "Álvaro Santos Andrés | Data & AI Solution Architect" if (page and page.is_homepage) else (page.title ~ " | " ~ config.site_name if page and page.title else config.site_name) %}
+  {% set page_description = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
+  {% set page_url = (config.site_url or '') ~ (page.url if page and page.url else '') %}
+  {% set image_path = (page.meta.image if page and page.meta and page.meta.image else 'assets/img/og-default.jpg') %}
+  {% set social_image = image_path if image_path.startswith('http') else ((config.site_url or '') ~ image_path.lstrip('/')) %}
+  {% set is_post = page and page.meta and page.meta.date %}
+  <link rel="preload" href="{{ 'assets/fonts/archivo-var.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ 'assets/fonts/geist-var.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#EDF2EE">
+  <meta name="theme-color" content="#080D0A" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="{{ 'article' if is_post else 'website' }}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_description }}">
+  <meta property="og:url" content="{{ page_url }}">
+  <meta property="og:image" content="{{ social_image }}">
+  <meta property="og:image:alt" content="{{ page_title }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page_title }}">
+  <meta name="twitter:description" content="{{ page_description }}">
+  <meta name="twitter:image" content="{{ social_image }}">
+  <meta name="twitter:image:alt" content="{{ page_title }}">
+  {% if page and page.meta and page.meta.layout == "wide" %}
+    <script>document.documentElement.classList.add("wide");</script>
+  {% endif %}
+  {% if page and page.meta and page.meta.template == "blog.html" %}
+    <script>document.documentElement.classList.add("blog-index");</script>
+  {% endif %}
+  {% if page and page.meta and page.meta.template == "blog-post.html" %}
+    <script>document.documentElement.classList.add("blog-post");</script>
+  {% endif %}
+  {% if page and page.is_homepage %}
+    <script>document.documentElement.classList.add("home");</script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Álvaro Santos Andrés",
+      "jobTitle": "Data & AI Solution Architect",
+      "url": "{{ config.site_url }}",
+      "email": "mailto:alvsanand@gmail.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/alvsanand/",
+        "https://github.com/alvsanand"
+      ]
+    }
+    </script>
+  {% endif %}
+{% endblock %}
+
+{% block site_nav %}
+  {% if page and page.meta and page.meta.template in ["blog.html", "blog-post.html"] %}
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
+
+{% block footer %}
+  <footer class="site-footer" id="contact">
+    <div class="site-footer__inner">
+      <div class="site-footer__lead">
+        <p class="label">Contact</p>
+        <h2>Let's compare notes.</h2>
+        <p>For architecture conversations, talks, or a good problem, get in touch.</p>
+        <div class="site-footer__links">
+          <a class="btn btn--primary" href="mailto:alvsanand@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <ul class="footer-links">
+            <li><a href="https://github.com/alvsanand" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/alvsanand/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="{{ 'feed_rss_created.xml' | url }}">RSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <aside class="m-constellation" aria-hidden="true">
+        <div class="m-const-top"><span>Signal constellation / reprise</span><span>Square nodes only</span></div>
+        <svg class="m-const-svg" viewBox="0 0 540 150" focusable="false" role="img" aria-label="Decorative square-node constellation">
+                          <g class="m-const-grid">
+                            <line x1="0" y1="30" x2="540" y2="30"></line>
+                            <line x1="0" y1="60" x2="540" y2="60"></line>
+                            <line x1="0" y1="90" x2="540" y2="90"></line>
+                            <line x1="0" y1="120" x2="540" y2="120"></line>
+                            <line x1="90" y1="0" x2="90" y2="150"></line>
+                            <line x1="180" y1="0" x2="180" y2="150"></line>
+                            <line x1="270" y1="0" x2="270" y2="150"></line>
+                            <line x1="360" y1="0" x2="360" y2="150"></line>
+                            <line x1="450" y1="0" x2="450" y2="150"></line>
+                          </g>
+                          <path class="m-const-conn" d="M 20 110 H 110 V 72 H 200 V 92 H 300 V 48 H 400 V 70 H 520"></path>
+                          <path class="m-const-conn" d="M 200 92 V 124 H 360 V 104 H 470 V 70"></path>
+                          <path class="m-const-conn m-const-conn--thin" d="M 400 48 V 22 H 500"></path>
+                          <path class="m-const-packets m-const-packets--main" pathLength="100" d="M 20 110 H 110 V 72 H 200 V 92 H 300 V 48 H 400 V 70 H 520"></path>
+                          <path class="m-const-packets m-const-packets--alt" pathLength="100" d="M 200 92 V 124 H 360 V 104 H 470 V 70"></path>
+                          <g class="m-const-nodes">
+                            <rect class="m-const-node" x="105" y="67" width="10" height="10"></rect>
+                            <rect class="m-const-node m-const-node--hollow" x="195" y="87" width="10" height="10"></rect>
+                            <rect class="m-const-node" x="295" y="43" width="10" height="10"></rect>
+                            <rect class="m-const-node m-const-node--hollow" x="395" y="65" width="10" height="10"></rect>
+                            <rect class="m-const-node" x="355" y="99" width="10" height="10"></rect>
+                            <rect class="m-const-node m-const-node--hollow" x="465" y="65" width="10" height="10"></rect>
+                            <rect class="m-const-node" x="495" y="17" width="10" height="10"></rect>
+                          </g>
+                          <g class="m-const-ticks">
+                            <rect x="18" y="136" width="5" height="10"></rect>
+                            <rect x="70" y="132" width="5" height="14"></rect>
+                            <rect x="122" y="138" width="5" height="8"></rect>
+                            <rect x="174" y="130" width="5" height="16"></rect>
+                            <rect x="226" y="136" width="5" height="10"></rect>
+                            <rect x="278" y="128" width="5" height="18"></rect>
+                            <rect x="330" y="134" width="5" height="12"></rect>
+                            <rect x="382" y="138" width="5" height="8"></rect>
+                            <rect x="434" y="132" width="5" height="14"></rect>
+                            <rect x="486" y="136" width="5" height="10"></rect>
+                          </g>
+                        </svg>
+      </aside>
+      <div class="site-footer__meta">
+        <span>© 2026 Álvaro Santos Andrés</span>
+        <span>Built with MkDocs Material</span>
+      </div>
+    </div>
+  </footer>
+{% endblock %}

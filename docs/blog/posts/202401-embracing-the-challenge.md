@@ -1,10 +1,12 @@
 ---
+title: "Embracing the Challenge"
 date: 2024-01-22
 authors: [alvsanand]
+description: A reflection on stepping outside your comfort zone to keep pace with a fast-changing technology industry, and an introduction to the Datahub.local homelab project for 2024.
+image: /img/embracing-the-challenge.jpg
 categories:
-  - General
-  - Datahub.local
   - Learning
+  - DataHub.local
 ---
 # Embracing the Challenge
 
@@ -29,6 +31,6 @@ And speaking of learning, here are some effective ways to do it:
 
 As we enter the year 2024, I feel the need to take on something distinct, personal, and significant — an activity that propels me far beyond my comfort zone. Hence, I would like to start a new project called [**Datahub.local**](https://datahub-local.alvsanand.com/). Over the upcoming months, my goal is to conceive, create, and sustain **a personalized Data Platform** that can be operated within the confines of my home. This will afford me the opportunity to engage in exploration, experimentation, and, most importantly, **learn from failures**. Additional details will be shared in forthcoming articles.
 
-![Datahub.local](https://alvsanand.com/datahub-local/assets/img/logo.png){ width="40%" }
+![Datahub.local](https://datahub-local.alvsanand.com/assets/img/logo-horizontal.svg){ width="40%" }
 
 So, buckle up, because my new journey of **reinvention has just begun**.

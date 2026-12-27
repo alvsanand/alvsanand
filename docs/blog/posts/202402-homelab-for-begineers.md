@@ -1,14 +1,17 @@
 ---
+title: "Homelab for Beginners"
 date: 2024-02-04
 authors: [alvsanand]
+description: An introduction to homelabs, covering the hardware components they typically include, project ideas and tips for building one at low cost.
+image: /img/homelab.jpg
+slug: homelab-for-begineers
 categories:
-  - General
+  - DataHub.local
   - Hardware
-  - Datahub.local
 ---
-# Homelab For Begineers
+# Homelab for Beginners
 
-Another week brings with it a new update on [Datahub.local](https://www.alvsanand.com/datahub-local/). In our previous post [Journey to Datahub.local](202401-journey-to-datahub-local.md), we saw a general overview of how I plan to execute this project with details about goals, steps and some rules. This time, we're delving into the realm of **Homelabs** or **Home Labs**.
+Another week brings with it a new update on [DataHub.local](https://datahub-local.alvsanand.com/). In our previous post [Journey to DataHub.local](/blog/2024/01/28/journey-to-datahublocal/), we saw a general overview of how I plan to execute this project with details about goals, steps and some rules. This time, we're delving into the realm of **Homelabs** or **Home Labs**.
 
 !!! note
 

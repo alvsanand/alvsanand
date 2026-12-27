@@ -1,10 +1,12 @@
 ---
+title: "AWS and DuckDB: a Wild West Story"
 date: 2026-08-27
 authors: [alvsanand]
+description: Thoughts on DuckLabs joining AWS and what it could mean for DuckDB, with three theories and practical advice for keeping a data architecture portable.
+image: /img/duckdb_and_aws.jpg
 categories:
-  - General
   - Data
-  - Learning
+  - Open source
 ---
 
 # AWS and DuckDB: a Wild West Story

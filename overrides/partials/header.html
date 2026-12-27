@@ -1,0 +1,36 @@
+{% set class = "md-header" %}
+{% set current = page.url if page and page.url else "" %}
+<header class="{{ class }}" data-md-component="header">
+  <div class="md-header__inner s2-topbar">
+    <a href="{{ nav.homepage.url | url }}" class="s2-brand" aria-label="alvsanand.com — home">alvsanand.com</a>
+
+    <nav class="s2-nav" aria-label="Primary">
+      <a href="{{ nav.homepage.url | url }}"{% if page and page.is_homepage %} class="is-current" aria-current="page"{% endif %}>Home</a>
+      <a href="{{ 'cv/' | url }}"{% if current.startswith('cv/') %} class="is-current" aria-current="page"{% endif %}>CV</a>
+      <a href="{{ 'blog/' | url }}"{% if current.startswith('blog') %} class="is-current" aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ 'work/' | url }}"{% if current.startswith('work/') %} class="is-current" aria-current="page"{% endif %}>Work &amp; Talks</a>
+    </nav>
+
+    <div class="s2-tools">
+      {% if config.theme.palette %}
+        {% if not config.theme.palette is mapping %}
+          {% include "partials/palette.html" %}
+        {% endif %}
+      {% endif %}
+      {% if not config.theme.palette is mapping %}
+        {% include "partials/javascripts/palette.html" %}
+      {% endif %}
+
+      {% if "material/search" in config.plugins %}
+        {% set search = config.plugins["material/search"] | attr("config") %}
+        {% if search.enabled %}
+          <label class="md-header__button md-icon s2-icon-btn" for="__search" title="{{ lang.t('search') }}" aria-label="{{ lang.t('search') }}">
+            {% set icon = config.theme.icon.search or "material/magnify" %}
+            {% include ".icons/" ~ icon ~ ".svg" %}
+          </label>
+          {% include "partials/search.html" %}
+        {% endif %}
+      {% endif %}
+    </div>
+  </div>
+</header>

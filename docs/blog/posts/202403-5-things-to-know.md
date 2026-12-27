@@ -1,16 +1,19 @@
 ---
+title: "5 Essential Things to Know Before Building Your Homelab"
 date: 2024-03-02
 authors: [alvsanand]
+description: Five practical lessons learned from building a custom homelab, from planning and measuring to 3D printing, sourcing parts and handling customs.
+image: /img/hardware_case_final.jpg
 categories:
+  - DataHub.local
   - Hardware
-  - Datahub.local
 ---
 # 5 Essential Things to Know Before Building Your Homelab
 
-In my previous post, [Homelab For Begineers](202402-homelab-for-begineers.md), I provided a general overview of what a Homelab is, why you might want one, and a brief discussion of its architecture and components. After several weeks of hard work, patience, and even a few tears, I'm excited to announce that my own Homelab is finally up and running.
+In my previous post, [Homelab for Beginners](202402-homelab-for-begineers.md), I provided a general overview of what a Homelab is, why you might want one, and a brief discussion of its architecture and components. After several weeks of hard work, patience, and even a few tears, I'm excited to announce that my own Homelab is finally up and running.
 
-![Back of the case](https://datahub-local.alvsanand.com/assets/img/hardware_case_back.jpg){ width="300" }
-![Final assembly](https://datahub-local.alvsanand.com/assets/img/hardware_case_final.jpg){ width="300" }
+![Back of the case](/img/hardware_case_back.jpg){ width="300" }
+![Final assembly](/img/hardware_case_final.jpg){ width="300" }
 
 Rather than diving into the specifics of how I assembled it, I believe it's more beneficial to share a list of key insights that I wish I had known before embarking on this journey.
 
@@ -52,7 +55,7 @@ From realizing you're missing a critical component to encountering unforeseen co
 
 A significant consideration for Homelab enthusiasts, especially those sourcing equipment internationally, is the impact of customs regulations.
 
-As of July 1, 2021, a [new EU law]([EU law](https://taxation-customs.ec.europa.eu/buying-goods-online-coming-non-european-union-country_en)) has altered the landscape of importing goods from non-European Union countries, particularly from China. This legislation aims to level the playing field between Chinese and EU suppliers, but it introduces complexities for consumers.
+As of July 1, 2021, a [new EU law](https://taxation-customs.ec.europa.eu/buying-goods-online-coming-non-european-union-country_en) has altered the landscape of importing goods from non-European Union countries, particularly from China. This legislation aims to level the playing field between Chinese and EU suppliers, but it introduces complexities for consumers.
 
 Key changes include:
 

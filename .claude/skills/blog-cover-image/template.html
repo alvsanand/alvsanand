@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:"Archivo";src:url("docs/assets/fonts/archivo-var.woff2") format("woff2");font-weight:600 900;}
+@font-face{font-family:"Geist";src:url("docs/assets/fonts/geist-var.woff2") format("woff2");font-weight:400 700;}
+@font-face{font-family:"Geist Mono";src:url("docs/assets/fonts/geist-mono-var.woff2") format("woff2");font-weight:400 700;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#EDF2EE}
+.cover{position:relative;width:1200px;height:750px;overflow:hidden;background:#C6F432;color:#0E2B1C;padding:54px 60px 48px;display:flex;flex-direction:column;justify-content:space-between;}
+.cover.dark{background:#0E2B1C;color:#C6F432;}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(14,43,28,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(14,43,28,.10) 1px,transparent 1px);background-size:60px 60px;pointer-events:none;}
+.cover.dark .grid{background-image:linear-gradient(rgba(198,244,50,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(198,244,50,.12) 1px,transparent 1px);}
+.topbar{position:relative;display:flex;justify-content:space-between;align-items:center;font-family:"Geist Mono",monospace;font-size:20px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;}
+.brand{display:flex;align-items:center;gap:14px;font-family:"Archivo",sans-serif;font-size:28px;font-weight:800;letter-spacing:-.02em;text-transform:none;}
+.brand::before{content:"";width:14px;height:28px;background:currentColor;}
+.bottombar{position:relative;display:flex;justify-content:space-between;align-items:center;padding-top:18px;border-top:2px solid currentColor;font-family:"Geist Mono",monospace;font-size:19px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;}
+.mid{position:relative;display:flex;align-items:center;justify-content:center;gap:36px;flex:1;}
+/* Motif examples: keep ONE inside .mid and delete the others. */
+.db-tag{font-family:"Archivo",sans-serif;font-weight:800;font-size:230px;line-height:.78;letter-spacing:-.06em;text-transform:uppercase;display:flex;align-items:baseline;gap:20px;}
+.db-tag .a{color:transparent;-webkit-text-stroke:4px currentColor;}
+.db-tag .arrow{font-size:150px;line-height:1;letter-spacing:-.05em;}
+.db-tag .b{background:currentColor;color:#C6F432;padding:8px 26px 6px;line-height:.78;}
+.terminal{width:820px;height:390px;background:#0A1410;border:2px solid #C6F432;box-shadow:14px 14px 0 rgba(198,244,50,.35);display:flex;flex-direction:column;}
+.term-bar{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:2px solid #C6F432;font-family:"Geist Mono",monospace;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:#C6F432;}
+.term-bar i{width:10px;height:10px;background:#C6F432;display:block;}
+.term-bar span{margin-left:8px;}
+.term-body{padding:26px 28px;font-family:"Geist Mono",monospace;font-size:23px;line-height:1.8;color:#EAFBC9;flex:1;}
+.term-body .p{color:#C6F432;}
+.term-body .dim{opacity:.72;}
+.term-body .cursor{display:inline-block;width:13px;height:26px;background:#C6F432;vertical-align:-4px;margin-left:4px;}
+.net{position:relative;width:940px;height:420px;}
+.net svg{position:absolute;inset:0;width:100%;height:100%;}
+.node{position:absolute;display:flex;align-items:center;justify-content:center;width:170px;height:88px;background:#0E2B1C;color:#C6F432;font-family:"Geist Mono",monospace;font-size:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:2px solid #0E2B1C;box-shadow:7px 7px 0 rgba(14,43,28,.25);}
+.node.center{width:200px;height:112px;background:#C6F432;color:#0E2B1C;border:4px solid #0E2B1C;box-shadow:10px 10px 0 #0E2B1C;font-size:20px;font-weight:700;}
+</style>
+</head>
+<body>
+<article class="cover" id="cover">
+  <div class="grid"></div>
+  <div class="topbar"><span class="brand">alvsanand.com</span><span>Category / Category / 5 min read</span></div>
+  <div class="mid">
+    <!-- Replace with one motif from SKILL.md. Example numeric motif:
+    <div class="db-tag"><span class="a">Before</span><span class="arrow">→</span><span class="b">After</span></div>
+    -->
+  </div>
+  <div class="bottombar"><span>Short factual phrase</span><span>Short factual phrase</span></div>
+</article>
+</body>
+</html>

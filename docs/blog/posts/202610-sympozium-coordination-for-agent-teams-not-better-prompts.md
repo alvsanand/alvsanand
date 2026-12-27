@@ -1,7 +1,10 @@
 ---
+title: "Sympozium: Coordination for Agent Teams, Not Better Prompts"
 date: 2026-10-19
 authors: [alvsanand]
-categories: [OSS]
+description: An overview of Sympozium, a Kubernetes-native coordination layer for multi-agent AI systems, covering its design, coordination primitives, policies and architecture.
+image: /img/sympozium-coordination-cover.jpg
+categories: [AI, Open source]
 ---
 # Sympozium: Coordination for Agent Teams, Not Better Prompts
 

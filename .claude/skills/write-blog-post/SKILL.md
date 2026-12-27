@@ -45,6 +45,10 @@ categories:
 ---
 ```
 
+When the post gets a cover image, add `image: /img/<slug>-cover.jpg` and generate it
+with the `blog-cover-image` skill so it matches the site's Electric Folio / Acid Lime
+theme. Do not use the old Cobalt palette or a generic image for a site cover.
+
 Use the existing posts in `docs/blog/posts/` as the style and formatting reference. Use a filename beginning with `YYYYMM-`, followed by a short lowercase slug, for example `202608-topic-name.md`. Preserve the repository's Markdown conventions. Add a `## Sources` section when sources are provided or when the post discusses facts that need references.
 
 Before saving, show the proposed title, outline, filename, and frontmatter. If the user has already explicitly asked to create the post, proceed without asking for a second confirmation after the interview. Otherwise, ask before creating or replacing a file.

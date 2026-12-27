@@ -1,7 +1,10 @@
 ---
+title: "Choosing Between dbt v1 and dbt v2"
 date: 2026-11-20
 authors: [alvsanand]
-categories: [General]
+description: A comparison of dbt v1 and dbt v2 across runtime, licensing, editor tooling and support timelines, with guidance on which generation to choose and how to migrate.
+image: /img/choosing-between-dbt-v1-and-dbt-v2-cover.jpg
+categories: [Data, Open source]
 ---
 # Choosing Between dbt v1 and dbt v2
 

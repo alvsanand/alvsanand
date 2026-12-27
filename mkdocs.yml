@@ -1,25 +1,43 @@
-site_name: alvsanand.com
+site_name: Álvaro Santos Andrés
 site_url: https://www.alvsanand.com
-site_author: Alvaro Santos Andres
+site_author: Álvaro Santos Andrés
 site_description: >-
-  This is the personal blog of Alvaro Santos
+  Personal site of Álvaro Santos Andrés, Data & AI Solution Architect: writing
+  on cloud, data and AI, selected work and CV.
 
 theme:
   name: material
-  icon:
-    logo: "fontawesome/brands/microblog"
+  custom_dir: overrides
+  language: en
+  favicon: assets/img/favicon.svg
+  font: false
   palette:
-    primary: white
-    scheme: default
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to the night edition
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to the day edition
   features:
     - content.code.copy
     - content.tooltips
-    - navigation.tabs
     - navigation.top
-    - navigation.expand
+    - search.highlight
+    - search.suggest
+    - search.share
 
 extra_css:
-  - assets/custom.css
+  - assets/stylesheets/tokens.css
+  - assets/stylesheets/extra.css
+
+extra_javascript:
+  - assets/javascripts/site.js
 
 markdown_extensions:
   - attr_list
@@ -39,14 +57,17 @@ markdown_extensions:
   - pymdownx.superfences
 
 plugins:
+  - search:
+      lang: en
   - blog:
-      archive: false
-      categories_toc: false
+      archive: true
+      categories_toc: true
+      authors_profiles: true
+      post_readtime: true
+      pagination_per_page: 9
   - macros:
       include_dir: .
   - glightbox
-  - social:
-      cards: true
   - rss:
       match_path: "blog/posts/.*"
       date_from_meta:
@@ -57,6 +78,8 @@ plugins:
 
 # Page tree
 nav:
-  - About: index.md
+  - Home: index.md
+  - CV: cv.md
   - Blog:
       - blog/index.md
+  - Work & Talks: work.md

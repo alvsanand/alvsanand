@@ -1,9 +1,12 @@
 ---
+title: "Yet Another Kubernetes To-Do List"
 date: 2024-04-02
 authors: [alvsanand]
+description: A checklist of things to sort out when running Kubernetes at home, covering distributions, storage, security, secrets, GitOps, certificates and monitoring.
+image: /img/kubernetes-to-do-list.png
 categories:
+  - DataHub.local
   - DevOps
-  - Datahub.local
 ---
 # Yet Another Kubernetes To-Do List
 

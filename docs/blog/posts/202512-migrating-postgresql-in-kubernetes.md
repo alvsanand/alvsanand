@@ -1,9 +1,12 @@
 ---
+title: "Migrating PostgreSQL in Kubernetes: A Homelab Christmas Adventure"
 date: 2025-12-26
 authors: [alvsanand]
+description: How to upgrade CloudNativePG from PostgreSQL 16 on Bookworm to PostgreSQL 17 on Trixie using a blue-green migration and an ExternalName service for zero downtime.
+image: /img/cnpg-upgrade-info.webp
 categories:
+  - DataHub.local
   - DevOps
-  - Datahub.local
 ---
 #  Migrating PostgreSQL in Kubernetes: A Homelab Christmas Adventure
 
@@ -17,7 +20,7 @@ However, in my Homelab \([Datahub.local](https://github.com/datahub-local)\), I 
 
 ## The Challenge: It's Not Just One Version
 
-![CNPG Upgrade Infographic](/img/cnpg-upgrade-info.png){ width="50%" }
+![CNPG Upgrade Infographic](/img/cnpg-upgrade-info.webp){ width="50%" }
 
 Before diving into the "how," it's important to understand that with CloudNativePG, you aren't just managing one version. You are juggling two:
 1.  **The PostgreSQL Version**

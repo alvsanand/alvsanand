@@ -1,10 +1,11 @@
 ---
+title: "The Open Source Trojan Horse"
 date: 2026-09-15
 authors: [alvsanand]
+description: A look at companies that change open-source licenses after building a community, the forks and ecosystem splits that followed, and why the single-vendor playbook is ending.
+image: /img/oss-trojan-horse.jpg
 categories:
-  - General
-  - Learning
-  - OSS
+  - Open source
 ---
 
 # The Open Source Trojan Horse

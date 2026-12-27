@@ -1,0 +1,78 @@
+{% extends "main.html" %}
+
+{% block container %}
+<div class="blog-post-page">
+  <article class="blog-article">
+    <header class="page-header blog-article__header">
+      <div class="wrap">
+        <a class="back-link" href="{{ 'blog/' | url }}">← All posts</a>
+        <p class="post-meta">
+          {% for category in page.categories %}
+            <a class="chip" href="{{ category.url | url }}">{{ category.title }}</a>
+          {% endfor %}
+          <time datetime="{{ page.config.date.created }}">{{ page.config.date.created | date }}</time>
+          {% if page.config.readtime %}<span>· {{ page.config.readtime }} min read</span>{% endif %}
+        </p>
+        <h1 class="blog-article__title">{{ page.title }}</h1>
+        {% if page.meta.description %}<p class="blog-article__lead">{{ page.meta.description }}</p>{% endif %}
+        {% if page.authors %}
+        <div class="byline">
+          {% for author in page.authors %}
+            {% if author.url %}
+            <a class="byline__author" href="{{ author.url | url }}">
+            {% else %}
+            <span class="byline__author">
+            {% endif %}
+              <img src="{{ author.avatar | url }}" alt="" width="36" height="36">
+              <span><strong>{{ author.name }}</strong><small>{{ author.description }}</small></span>
+            {% if author.url %}</a>{% else %}</span>{% endif %}
+          {% endfor %}
+        </div>
+        {% endif %}
+      </div>
+    </header>
+
+    <div class="wrap blog-article__layout">
+      <div class="article-sheet" data-reveal>
+        <aside class="m-post-margin" aria-hidden="true">
+          <span class="m-margin-rule"></span>
+          <span class="m-margin-cursor"></span>
+          <div class="m-ruler"></div>
+        </aside>
+        <div class="article-sheet__main">
+          <div class="article-doc-top">
+            <span>Blog</span>
+            <span>{% if page.config.readtime %}{{ page.config.readtime }} min read{% else %}Article{% endif %}</span>
+          </div>
+          <div class="blog-article__content md-typeset">
+            {{ page.content }}
+          </div>
+        </div>
+      </div>
+      <aside class="blog-toc" aria-label="On this page" hidden>
+        <p class="label">On this page</p>
+        <nav class="blog-toc__nav" id="blog-toc-nav"></nav>
+      </aside>
+    </div>
+
+    <footer class="wrap blog-article__footer">
+      {% if page.authors %}
+      {% set author = page.authors[0] %}
+      <div class="author-card" data-reveal>
+        <img src="{{ author.avatar | url }}" alt="" width="64" height="64">
+        <div>
+          <p class="label">Written by</p>
+          <p class="author-card__name">{{ author.name }}</p>
+          <p>{{ author.description }}</p>
+        </div>
+      </div>
+      {% endif %}
+      <div class="article-cta">
+        <a class="text-link" href="{{ 'blog/' | url }}">← All posts</a>
+        <a class="text-link" href="{{ 'cv/' | url }}">View CV <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="{{ 'work/' | url }}">Work &amp; Talks <span aria-hidden="true">→</span></a>
+      </div>
+    </footer>
+  </article>
+</div>
+{% endblock %}

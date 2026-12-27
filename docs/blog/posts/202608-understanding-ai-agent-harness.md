@@ -1,9 +1,11 @@
 ---
+title: "Understanding the AI Agent Harness"
 date: 2026-08-22
 authors: [alvsanand]
+description: An explanation of what an AI agent harness does and how opencode implements it, from the execution loop and context management to permissions, plugins and persistence.
+image: /img/ai_agent_harness.jpg
 categories:
-  - General
-  - Datahub.local
+  - AI
   - Learning
 ---
 

@@ -1,7 +1,10 @@
 ---
+title: "Run your first Sympozium agent with kubectl"
 date: 2026-11-10
 authors: [alvsanand]
-categories: [General]
+description: A step-by-step guide to installing Sympozium and running a first AI agent on Kubernetes with kubectl, including Agents, AgentRuns, Ensembles and MCP servers.
+image: /img/run-your-first-sympozium-agent-cover.jpg
+categories: [AI, DevOps]
 ---
 # Run your first Sympozium agent with kubectl
 
