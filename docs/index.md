@@ -123,7 +123,6 @@ hide:
           </div>
         </div>
         <span class="m-now-rail" aria-hidden="true"></span>
-        <span class="m-now-cursor" aria-hidden="true"></span>
       </div>
     </div>
   </section>
