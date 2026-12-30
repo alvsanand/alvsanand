@@ -1787,7 +1787,13 @@ body[data-md-color-scheme="slate"] .about-band .section-head .highlight-swipe { 
   mask-image: linear-gradient(90deg, #000 0%, #000 32%, transparent 56%);
 }
 @media (max-width: 900px) {
-  .hero-banner-band .hero-visual { max-width: none; }
+  .hero-banner-band .hero-visual {
+    --hero-ink: var(--ink);
+    --hero-ink2: var(--ink2);
+    --hero-line: var(--ink);
+    --hero-paper: var(--bg);
+    max-width: none;
+  }
   .hero-banner-band .hero-grid {
     position: relative;
     top: auto;

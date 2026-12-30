@@ -31,7 +31,7 @@ hide:
         <span class="m-ledger-scan" aria-hidden="true"></span>
         <div class="m-ledger-row"><span class="m-ledger-num">01</span><span class="m-ledger-key">Now</span><span class="m-ledger-val">Data &amp; AI Solution Architect</span></div>
         <div class="m-ledger-row"><span class="m-ledger-num">02</span><span class="m-ledger-key">Focus</span><span class="m-ledger-val">Data platforms &amp; AI</span></div>
-        <div class="m-ledger-row"><span class="m-ledger-num">03</span><span class="m-ledger-key">Cloud</span><span class="m-ledger-val">AWS &amp; GCP</span></div>
+        <div class="m-ledger-row"><span class="m-ledger-num">03</span><span class="m-ledger-key">Stack</span><span class="m-ledger-val">AWS &amp; Databricks</span></div>
         <div class="m-ledger-row"><span class="m-ledger-num">04</span><span class="m-ledger-key">Alongside</span><span class="m-ledger-val">Open source, writing, talks</span></div>
       </div>
     </div>
@@ -39,7 +39,7 @@ hide:
 
   <section class="band cv-section cv-profile" data-reveal>
     <div class="wrap">
-      <p class="cv-lead">Data and AI solution architect with 15+ years across software engineering, data and cloud. I design cloud migration strategies, data platforms and AI-ready architectures, with hands-on depth across AWS, GCP, Kubernetes and the modern data stack. I share what I learn through conference talks, open-source projects and long-form technical writing.</p>
+      <p class="cv-lead">Data and AI solution architect with 15+ years across software engineering, data and cloud. I design cloud migration strategies, data platforms and AI-ready architectures, with hands-on depth across AWS, Databricks, Kubernetes and the modern data stack. I share what I learn through conference talks, open-source projects and long-form technical writing.</p>
     </div>
   </section>
 
@@ -66,7 +66,7 @@ hide:
         <p class="label">Selected outcomes</p>
         <ul class="cv-outcomes" data-reveal-group>
           <li data-reveal><strong>Built DataHub.local from scratch.</strong> Designed and operate a complete data platform at home on Kubernetes, covering lakehouse, observability, GitOps and security, and documented the journey publicly.</li>
-          <li data-reveal><strong>Designed cloud migration strategies.</strong> Led cloud projects and architecture work for multiple companies across AWS and GCP.</li>
+          <li data-reveal><strong>Designed cloud migration strategies.</strong> Led cloud projects and architecture work for multiple companies across AWS and Databricks.</li>
           <li data-reveal><strong>Focused on Data &amp; Data for AI.</strong> Hands-on architecture work across lakehouse, dbt, DuckDB, PostgreSQL and AI agent systems, with technical deep dives published on this site.</li>
           <li data-reveal><strong>Shared knowledge openly.</strong> Delivered conference talks, online workshops and open-source projects for cloud, data and platform engineering.</li>
         </ul>
@@ -81,7 +81,7 @@ hide:
         <li class="timeline-item" data-reveal>
           <p class="timeline-meta">Now</p>
           <h2>Data &amp; AI Solution Architect</h2>
-          <p>Cloud and data/AI solution architecture: migration strategy, multi-cloud architecture on AWS and GCP, data platform design and AI-ready data foundations. Current focus: Data &amp; Data for AI.</p>
+          <p>Cloud and data/AI solution architecture: migration strategy, architecture on AWS and Databricks, data platform design and AI-ready data foundations. Current focus: Data &amp; Data for AI.</p>
         </li>
         <li class="timeline-item" data-reveal>
           <p class="timeline-meta">Focus</p>
@@ -105,7 +105,7 @@ hide:
           <div class="cv-skill-group">
             <h3>Cloud &amp; platform</h3>
             <div class="chip-row">
-              <span class="chip">AWS</span><span class="chip">GCP</span><span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">Terraform</span><span class="chip">Argo CD</span><span class="chip">Helm</span><span class="chip">GitHub Actions</span><span class="chip">Grafana</span><span class="chip">Prometheus</span><span class="chip">Elasticsearch</span>
+              <span class="chip">AWS</span><span class="chip">Databricks</span><span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">Terraform</span><span class="chip">Argo CD</span><span class="chip">Helm</span><span class="chip">GitHub Actions</span><span class="chip">Grafana</span><span class="chip">Prometheus</span><span class="chip">Elasticsearch</span>
             </div>
           </div>
           <div class="cv-skill-group">

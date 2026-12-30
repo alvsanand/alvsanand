@@ -291,7 +291,7 @@ hide:
           </div>
           <div class="stat">
             <span class="stat-value">2</span>
-            <span class="stat-label">cloud platforms — AWS &amp; GCP certified</span>
+            <span class="stat-label">core platforms — AWS &amp; Databricks</span>
           </div>
           <div class="stat">
             <span class="stat-value">3</span>
@@ -304,7 +304,7 @@ hide:
         <li class="timeline-item">
           <p class="timeline-meta">Now</p>
           <h3>Data &amp; AI Solution Architect</h3>
-          <p>Designing data and AI architectures and helping teams make sound decisions across AWS and GCP. Current focus: Data &amp; Data for AI.</p>
+          <p>Designing data and AI architectures and helping teams make sound decisions across AWS and Databricks. Current focus: Data &amp; Data for AI.</p>
         </li>
         <li class="timeline-item">
           <p class="timeline-meta">Before</p>
