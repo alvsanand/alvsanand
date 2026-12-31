@@ -1,0 +1,517 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="An introduction to homelabs, covering the hardware components they typically include, project ideas and tips for building one at low cost.">
+      
+      
+        <meta name="author" content="Álvaro Santos Andrés">
+      
+      
+        <link rel="canonical" href="https://www.alvsanand.com/blog/2024/02/04/homelab-for-begineers/">
+      
+      
+        <link rel="prev" href="../../../01/28/journey-to-datahublocal/">
+      
+      
+        <link rel="next" href="../../../03/02/5-essential-things-to-know-before-building-your-homelab/">
+      
+      
+        
+      
+      
+        <link rel="alternate" type="application/rss+xml" title="RSS feed" href="../../../../../feed_rss_created.xml">
+        <link rel="alternate" type="application/rss+xml" title="RSS feed of updated content" href="../../../../../feed_rss_updated.xml">
+      
+      <link rel="icon" href="../../../../../assets/img/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Homelab for Beginners - Álvaro Santos Andrés</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../assets/stylesheets/tokens.css">
+    
+      <link rel="stylesheet" href="../../../../../assets/stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  
+  
+  
+  
+  
+  <link rel="preload" href="../../../../../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../../../../assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#EDF2EE">
+  <meta name="theme-color" content="#080D0A" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Álvaro Santos Andrés">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Homelab for Beginners | Álvaro Santos Andrés">
+  <meta property="og:description" content="An introduction to homelabs, covering the hardware components they typically include, project ideas and tips for building one at low cost.">
+  <meta property="og:url" content="https://www.alvsanand.com/blog/2024/02/04/homelab-for-begineers/">
+  <meta property="og:image" content="https://www.alvsanand.com/img/homelab.jpg">
+  <meta property="og:image:alt" content="Homelab for Beginners | Álvaro Santos Andrés">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Homelab for Beginners | Álvaro Santos Andrés">
+  <meta name="twitter:description" content="An introduction to homelabs, covering the hardware components they typically include, project ideas and tips for building one at low cost.">
+  <meta name="twitter:image" content="https://www.alvsanand.com/img/homelab.jpg">
+  <meta name="twitter:image:alt" content="Homelab for Beginners | Álvaro Santos Andrés">
+  
+  
+  
+    <script>document.documentElement.classList.add("blog-post");</script>
+  
+  
+
+  <link href="../../../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <div class="md-header__inner s2-topbar">
+    <a href="../../../../.." class="s2-brand" aria-label="alvsanand.com — home">alvsanand.com</a>
+
+    <nav class="s2-nav" aria-label="Primary">
+      <a href="../../../../..">Home</a>
+      <a href="../../../../../cv/">CV</a>
+      <a href="../../../../" class="is-current" aria-current="page">Blog</a>
+      <a href="../../../../../work/">Work &amp; Talks</a>
+    </nav>
+
+    <div class="s2-tools">
+      
+        
+          <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom" aria-label="Switch to the night edition" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to the night edition" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom" aria-label="Switch to the day edition" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to the day edition" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+        
+      
+      
+        <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+      
+
+      
+        
+        
+          <label class="md-header__button md-icon s2-icon-btn" for="__search" title="Search" aria-label="Search">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+          </label>
+          <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"></path></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+        
+      
+    </div>
+  </div>
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+  
+  
+
+          
+<div class="blog-post-page">
+  <article class="blog-article">
+    <header class="page-header blog-article__header">
+      <div class="wrap">
+        <a class="back-link" href="../../../../">← All posts</a>
+        <p class="post-meta">
+          
+            <a class="chip" href="../../../../category/datahublocal/">DataHub.local</a>
+          
+            <a class="chip" href="../../../../category/hardware/">Hardware</a>
+          
+          <time datetime="2024-02-04 00:00:00+00:00">February 4, 2024</time>
+          <span>· 6 min read</span>
+        </p>
+        <h1 class="blog-article__title">Homelab for Beginners</h1>
+        <p class="blog-article__lead">An introduction to homelabs, covering the hardware components they typically include, project ideas and tips for building one at low cost.</p>
+        
+        <div class="byline">
+          
+            
+            <a class="byline__author" href="../../../../author/alvsanand/">
+            
+              <img src="/assets/img/portrait.jpg" alt="" width="36" height="36">
+              <span><strong>Álvaro Santos Andrés</strong><small>Data &amp; AI Solution Architect</small></span>
+            </a>
+          
+        </div>
+        
+      </div>
+    </header>
+
+    <div class="wrap blog-article__layout">
+      <div class="article-sheet" data-reveal>
+        <aside class="m-post-margin" aria-hidden="true">
+          <span class="m-margin-rule"></span>
+          <span class="m-margin-cursor"></span>
+          <div class="m-ruler"></div>
+        </aside>
+        <div class="article-sheet__main">
+          <div class="article-doc-top">
+            <span>Blog</span>
+            <span>6 min read</span>
+          </div>
+          <div class="blog-article__content md-typeset">
+            <h1 id="homelab-for-beginners">Homelab for Beginners</h1>
+<p>Another week brings with it a new update on <a href="https://datahub-local.alvsanand.com/">DataHub.local</a>. In our previous post <a href="/blog/2024/01/28/journey-to-datahublocal/">Journey to DataHub.local</a>, we saw a general overview of how I plan to execute this project with details about goals, steps and some rules. This time, we're delving into the realm of <strong>Homelabs</strong> or <strong>Home Labs</strong>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>In this article, I will exclusively concentrate on the hardware perspective. Subsequent topics to be covered in the future will include areas such as operating systems, bootstrapping, application orchestration, security, and more.</p>
+</div>
+<h2 id="what-is-a-homelab">What is a Homelab?</h2>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="/img/homelab.jpg" data-desc-position="bottom"><img alt="Homelab" src="/img/homelab.jpg" width="50%"></a></p>
+<p>If <em>Homelab</em> is as foreign word to you as a penguin in the desert, let me break it down for you. A Homelab is like having your own little tech playground at home – a server or a bunch of them where you can host any kind of applications and services.</p>
+<p>Furthermore, a <em>Homelab</em> is a dedicated space where IT enthusiasts and professionals can experiment with various hardware and software configurations in a controlled environment. It's essentially a mini data center at home, providing a hands-on experience for learning, testing, and skill development.</p>
+<h2 id="why-do-you-need-a-homelab">Why do you need a homelab?</h2>
+<p>You don't but setting up a Homelab is a powerful tool for personal and professional growth in the IT field. It allows you to:</p>
+<ul>
+<li><strong>Gain Practical Experience</strong>: Homelabs provide a platform to apply theoretical knowledge in a real-world setting, helping you build confidence in your skills.</li>
+<li><strong>Test New Technologies</strong>: Stay ahead of the curve by experimenting with the latest technologies and software without the fear of disrupting a production environment.</li>
+<li><strong>Enhance Troubleshooting Skills</strong>: Encounter and resolve issues in a controlled environment, honing your ability to troubleshoot and debug problems effectively.</li>
+</ul>
+<h2 id="components">Components</h2>
+<p>A well-rounded Homelab typically includes the following components:</p>
+<pre class="mermaid"><code>graph TB
+  subgraph SR ["Server Rack / Cabinet"]
+    subgraph C [Computing Hardware]
+      S1[Server 1]
+      S2[Server 2]
+      DP[Desktop PC]
+    end
+
+    subgraph N [Networking Equipment]
+      R[Router]
+      R[Switch]
+      A[Access Point]
+    end
+
+    subgraph S [Storage Solutions]
+      LS[Local Storage]
+      NAS[NAS]
+      CS[Cloud Storage]
+    end
+
+    subgraph P [Power Management]
+      UPS[UPS]
+      PS[Power Supply]
+    end
+
+    CM[Cable Management]
+  end
+
+  P --&gt; C --&gt; N &amp; S
+  UPS --&gt; PS
+  S1 &lt;--&gt; S2 &lt;--&gt; DP</code></pre>
+<p>Understanding how these components interact is essential for creating a functional and efficient Homelab.</p>
+<h3 id="computing-hardware">Computing Hardware</h3>
+<p>Compute infrastructure forms the backbone of a Homelab and typically includes servers and client machines. These can range from repurposed desktop computers to dedicated server hardware. These machines run various virtual machines or containers, enabling users to create and manage different computing environments.</p>
+<ul>
+<li><strong>Servers</strong>: Dedicated server hardware, such as enterprise-grade servers, repurposed desktop computers, or rack-mounted servers. These servers run virtual machines or containers to create different computing environments.</li>
+<li><strong>Workstations</strong>: High-performance desktops and laptops for various tasks, including development, testing, and running specific applications.</li>
+<li><strong>Microcontrollers</strong>: Small devices like Raspberry Pi or Arduino for projects requiring low-power consumption or specialized functionalities.</li>
+</ul>
+<h3 id="networking-equipment">Networking Equipment</h3>
+<p>Networking components are needed for connecting the computing devices.</p>
+<ul>
+<li><strong>Routers</strong>: Home routers for basic networking needs or enterprise-grade routers for more advanced configurations.</li>
+<li><strong>Switches</strong>: Unmanaged switches for simple setups or managed switches for network customization and optimization.</li>
+<li><strong>Access Points</strong>: Single-band or dual-band access points for wireless networking within the Homelab.</li>
+</ul>
+<h3 id="storage-solutions">Storage Solutions</h3>
+<p>Data is the essential aspect of any Homelab. Having a well-organized storage setup is key for running applications and storing the data. Therefore, choose storage solutions based on capacity and performance requirements.</p>
+<ul>
+<li><strong>Local Storage</strong>: Hard disk drives (HDD) or solid-state drives (SSD) for storing data on individual servers or workstations.</li>
+<li><strong>Network-Attached Storage (NAS)</strong>: Dedicated NAS devices or DIY NAS setups using software like FreeNAS to centralize storage.</li>
+<li><strong>Cloud Storage</strong>: Utilizing cloud storage services such as AWS S3 or Google Cloud Storage for offsite backups or data sharing.</li>
+</ul>
+<h3 id="power-management">Power Management</h3>
+<p>Ensuring a stable power to our devices is crucial for the reliability. Besides, we need also ways to protect against power outages and provide time to shut down equipment properly.</p>
+<ul>
+<li><strong>Power Supplies</strong>: Standard ATX power supplies for individual components or redundant power supplies for servers.</li>
+<li><strong>Uninterruptible Power Supplies (UPS)</strong>: Line-interactive or online UPS to protect against power outages and provide time for proper shutdown.</li>
+</ul>
+<h3 id="organization-tools">Organization Tools</h3>
+<p>Using tools for organizing the rest of components is essential to have an efficient and tidy Homelab setup. hey help maximize space, improve airflow, and provide a structured environment for your components. Proper organization enhances accessibility and aesthetics.</p>
+<ul>
+<li><strong>Server Racks</strong>: An open structure with vertical mounting rails, lacking side panels and doors. </li>
+<li><strong>Cabinets</strong>: An enclosed structure with side panels, front/rear doors, and often locking mechanisms. Provides additional security, protection from dust, and controlled airflow. Suitable for a neater appearance and reduced noise.</li>
+<li><strong>Cable Management</strong>: Cable organizers and ties for maintaining a clean and organized cabling infrastructure.</li>
+</ul>
+<h2 id="cool-ideas-for-your-homelab">Cool Ideas for Your Homelab</h2>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="/img/apps.png" data-desc-position="bottom"><img alt="Apps" src="/img/apps.png"></a></p>
+<p>Now that you have your Homelab set up, the possibilities are endless for exciting projects and experiments. Here are some cool ideas to spark your creativity:</p>
+<ul>
+<li><strong>Home Automation Hub</strong>: Transform your Homelab into a central hub for home automation. Use platforms like Home Assistant or OpenHAB to control smart devices, set up routines, and experiment with IoT (Internet of Things) integrations.</li>
+<li><strong>Media Server</strong>: Create a media server to centralize your music, movies, and TV shows. Platforms like Plex or Jellyfin allow you to organize and stream your media collection to various devices within your home network.</li>
+<li><strong>Private Cloud Services</strong>: Explore self-hosted cloud services using tools like Nextcloud or ownCloud. Set up your private cloud for file storage, calendar, contacts, and more, providing an alternative to commercial cloud solutions.</li>
+<li><strong>Game Server Hosting</strong>: Host your own game servers for popular titles or create a Minecraft server for you and your friends. It's a fun way to enjoy gaming while managing server configurations and networking.</li>
+<li><strong>Dockerized Applications</strong>: Experiment with containerization using Docker. Deploy applications like WordPress, GitLab, or Grafana in containers, making it easy to manage, update, and scale your services.</li>
+<li><strong>DevOps Playground</strong>: Turn your Homelab into a DevOps playground. Practice continuous integration and deployment (CI/CD) pipelines, container orchestration with Kubernetes, and explore infrastructure as code (IaC) with tools like Ansible or Terraform.</li>
+<li><strong>Network Monitoring</strong>: Set up network monitoring tools such as Nagios, Prometheus, or Grafana to gain insights into your Homelab's performance. Monitor bandwidth, device health, and other metrics to enhance your networking skills.</li>
+<li><strong>Machine Learning Playground</strong>: Explore machine learning and artificial intelligence in your Homelab. Set up Jupyter Notebooks, TensorFlow, or other ML frameworks to experiment with data analysis, model training, and predictive analytics.</li>
+</ul>
+<h2 id="tips-to-create-a-low-cost-homelab">Tips to Create a Low-cost Homelab</h2>
+<p>Finally, I'll be sharing some tips for assembling your own Homelab without breaking the bank. Keep in mind that building a functional Homelab doesn't have to strain your finances. Here are some frugal tips to consider:</p>
+<ul>
+<li><strong>Reuse Old Hardware</strong>: Give a new purpose to old computers and laptops by transforming them into servers or testing machines.</li>
+<li><strong>Buy Microcontrollers</strong>: buy budget devices like Raspberry Pi, which not only come at a lower cost but can also serve for running small applications.</li>
+<li><strong>Open-source Software</strong>: Leverage free and open-source software for virtualization, networking, and storage solutions.</li>
+<li><strong>Energy-efficient Components</strong>: Opt for energy-efficient hardware to save on electricity costs.</li>
+<li><strong>Start small</strong>: Familiarize yourself with the process through a small-scale project. As you gain more experience, you can advance to larger and more sophisticated setups.</li>
+</ul>
+<h2 id="conclusion">Conclusion</h2>
+<p>In summary, a Homelab proves to be a flexible resource for IT enthusiasts of all expertise levels. Whether you're a novice eager to delve into fundamentals or a seasoned professional aiming to stay abreast of cutting-edge technologies, a Homelab offers a dynamic and adaptable learning space. Begin modestly, and witness your Homelab expand in tandem with your IT proficiency.</p>
+<p>Keep in mind that the crucial aspect is aligning your Homelab projects with your specific interests and objectives. Just make it <strong>fun</strong> and <strong>enjoyable</strong> so your <strong>learning journey</strong> will be a great success.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="blog-toc" aria-label="On this page" hidden>
+        <p class="label">On this page</p>
+        <nav class="blog-toc__nav" id="blog-toc-nav"></nav>
+      </aside>
+    </div>
+
+    <footer class="wrap blog-article__footer">
+      
+      
+      <div class="author-card" data-reveal>
+        <img src="/assets/img/portrait.jpg" alt="" width="64" height="64">
+        <div>
+          <p class="label">Written by</p>
+          <p class="author-card__name">Álvaro Santos Andrés</p>
+          <p>Data &amp; AI Solution Architect</p>
+        </div>
+      </div>
+      
+      <div class="article-cta">
+        <a class="text-link" href="../../../../">← All posts</a>
+        <a class="text-link" href="../../../../../cv/">View CV <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="../../../../../work/">Work &amp; Talks <span aria-hidden="true">→</span></a>
+      </div>
+    </footer>
+  </article>
+</div>
+
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+  <footer class="site-footer" id="contact">
+    <div class="site-footer__inner">
+      <div class="site-footer__lead">
+        <p class="label">Contact</p>
+        <h2>Let's compare notes.</h2>
+        <p>For architecture conversations, talks, or a good problem, get in touch.</p>
+        <div class="site-footer__links">
+          <a class="btn btn--primary" href="mailto:alvsanand@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <ul class="footer-links">
+            <li><a href="https://github.com/alvsanand" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/alvsanand/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="../../../../../feed_rss_created.xml">RSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <aside class="m-constellation" aria-hidden="true">
+        <div class="m-const-top"><span>Signal constellation / reprise</span><span>Square nodes only</span></div>
+        <svg class="m-const-svg" viewBox="0 0 540 150" focusable="false" role="img" aria-label="Decorative square-node constellation">
+                          <g class="m-const-grid">
+                            <line x1="0" y1="30" x2="540" y2="30"></line>
+                            <line x1="0" y1="60" x2="540" y2="60"></line>
+                            <line x1="0" y1="90" x2="540" y2="90"></line>
+                            <line x1="0" y1="120" x2="540" y2="120"></line>
+                            <line x1="90" y1="0" x2="90" y2="150"></line>
+                            <line x1="180" y1="0" x2="180" y2="150"></line>
+                            <line x1="270" y1="0" x2="270" y2="150"></line>
+                            <line x1="360" y1="0" x2="360" y2="150"></line>
+                            <line x1="450" y1="0" x2="450" y2="150"></line>
+                          </g>
+                          <path class="m-const-conn" d="M 20 110 H 110 V 72 H 200 V 92 H 300 V 48 H 400 V 70 H 520"></path>
+                          <path class="m-const-conn" d="M 200 92 V 124 H 360 V 104 H 470 V 70"></path>
+                          <path class="m-const-conn m-const-conn--thin" d="M 400 48 V 22 H 500"></path>
+                          <path class="m-const-packets m-const-packets--main" pathLength="100" d="M 20 110 H 110 V 72 H 200 V 92 H 300 V 48 H 400 V 70 H 520"></path>
+                          <path class="m-const-packets m-const-packets--alt" pathLength="100" d="M 200 92 V 124 H 360 V 104 H 470 V 70"></path>
+                          <g class="m-const-nodes">
+                            <rect class="m-const-node" x="105" y="67" width="10" height="10"></rect>
+                            <rect class="m-const-node m-const-node--hollow" x="195" y="87" width="10" height="10"></rect>
+                            <rect class="m-const-node" x="295" y="43" width="10" height="10"></rect>
+                            <rect class="m-const-node m-const-node--hollow" x="395" y="65" width="10" height="10"></rect>
+                            <rect class="m-const-node" x="355" y="99" width="10" height="10"></rect>
+                            <rect class="m-const-node m-const-node--hollow" x="465" y="65" width="10" height="10"></rect>
+                            <rect class="m-const-node" x="495" y="17" width="10" height="10"></rect>
+                          </g>
+                          <g class="m-const-ticks">
+                            <rect x="18" y="136" width="5" height="10"></rect>
+                            <rect x="70" y="132" width="5" height="14"></rect>
+                            <rect x="122" y="138" width="5" height="8"></rect>
+                            <rect x="174" y="130" width="5" height="16"></rect>
+                            <rect x="226" y="136" width="5" height="10"></rect>
+                            <rect x="278" y="128" width="5" height="18"></rect>
+                            <rect x="330" y="134" width="5" height="12"></rect>
+                            <rect x="382" y="138" width="5" height="8"></rect>
+                            <rect x="434" y="132" width="5" height="14"></rect>
+                            <rect x="486" y="136" width="5" height="10"></rect>
+                          </g>
+                        </svg>
+      </aside>
+      <div class="site-footer__meta">
+        <span>© 2026 Álvaro Santos Andrés</span>
+        <span>Built with MkDocs Material</span>
+      </div>
+    </div>
+  </footer>
+
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../..", "features": ["content.code.copy", "content.tooltips", "navigation.top", "search.highlight", "search.suggest", "search.share"], "search": "../../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../../../../../assets/javascripts/site.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

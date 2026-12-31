@@ -1,0 +1,255 @@
+/* Electric Folio theme tokens and self-hosted typefaces. */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo-var.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/geist-var.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../fonts/geist-mono-var.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --font-display: "Archivo", "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-body: "Geist", "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", "Cascadia Mono", Menlo, Consolas, monospace;
+  --wrap: 1320px;
+  --gutter: clamp(20px, 4.2vw, 56px);
+  --section-y: clamp(56px, 7vw, 100px);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --speed: 220ms;
+}
+
+/* Default palette: Acid Lime, day edition. */
+:root {
+  color-scheme: light;
+  --bg: #EDF2EE;
+  --bg2: #E6F3D2;
+  --surface: #F8FBF5;
+  --ink: #0C1410;
+  --ink2: #25322B;
+  --muted: #526259;
+  --line: #C5D2C8;
+  --line2: #132019;
+  --accent: #0E2B1C;
+  --accent2: #173F2C;
+  --on-accent: #EAFBC9;
+  --field: #C6F432;
+  --on-field: #0E1507;
+  --field2: #DFF3B5;
+  --on-field2: #0C1410;
+}
+
+/* Acid Lime, night edition. */
+body[data-md-color-scheme="slate"] {
+  color-scheme: dark;
+  --bg: #080D0A;
+  --bg2: #101C13;
+  --surface: #121D16;
+  --ink: #F1F5E9;
+  --ink2: #CCD9C4;
+  --muted: #96AA98;
+  --line: #26382B;
+  --line2: #4C6653;
+  --accent: #C8F23A;
+  --accent2: #D7FA6A;
+  --on-accent: #0B1207;
+  --field: #C8F23A;
+  --on-field: #0B1207;
+  --field2: #24351A;
+  --on-field2: #E4F3D4;
+}
+
+/* Electric Cobalt. */
+html[data-palette="electric-cobalt"] {
+  --bg: #F2F5FB;
+  --bg2: #DCE4FF;
+  --surface: #FAFBFE;
+  --ink: #0A1122;
+  --ink2: #26314A;
+  --muted: #52607A;
+  --line: #BECAE0;
+  --line2: #172445;
+  --accent: #2647E0;
+  --accent2: #1832B0;
+  --on-accent: #F8FAFF;
+  --field: #2647E0;
+  --on-field: #F8FAFF;
+  --field2: #C9D5FF;
+  --on-field2: #0A1122;
+}
+html[data-palette="electric-cobalt"] body[data-md-color-scheme="slate"] {
+  --bg: #070C18;
+  --bg2: #0D1630;
+  --surface: #111C3A;
+  --ink: #F2F5FF;
+  --ink2: #C8D3F5;
+  --muted: #97A7CE;
+  --line: #26355F;
+  --line2: #5265A0;
+  --accent: #6B86FF;
+  --accent2: #9FB1FF;
+  --on-accent: #060A16;
+  --field: #6B86FF;
+  --on-field: #060A16;
+  --field2: #182754;
+  --on-field2: #F2F5FF;
+}
+
+/* Signal Vermilion. */
+html[data-palette="signal-vermilion"] {
+  --bg: #EEF1F5;
+  --bg2: #FFDCCB;
+  --surface: #F8FAFC;
+  --ink: #11151C;
+  --ink2: #2A323E;
+  --muted: #556170;
+  --line: #C3CCD8;
+  --line2: #1B222C;
+  --accent: #D03412;
+  --accent2: #A62B10;
+  --on-accent: #FFF8F3;
+  --field: #D03412;
+  --on-field: #FFF8F3;
+  --field2: #FFD3BE;
+  --on-field2: #11151C;
+}
+html[data-palette="signal-vermilion"] body[data-md-color-scheme="slate"] {
+  --bg: #0F1115;
+  --bg2: #271813;
+  --surface: #1A202A;
+  --ink: #F3F1EE;
+  --ink2: #D6D2CE;
+  --muted: #A8ADB4;
+  --line: #3A424D;
+  --line2: #5E6A77;
+  --accent: #FF6A43;
+  --accent2: #FF9A7F;
+  --on-accent: #190C07;
+  --field: #FF6A43;
+  --on-field: #190C07;
+  --field2: #3B2119;
+  --on-field2: #FFE3D6;
+}
+
+/* Editorial Magenta. */
+html[data-palette="editorial-magenta"] {
+  --bg: #F4F1F7;
+  --bg2: #F6DDEB;
+  --surface: #FCF9FD;
+  --ink: #1A0F1C;
+  --ink2: #35263A;
+  --muted: #66566C;
+  --line: #D9C7D6;
+  --line2: #2B1630;
+  --accent: #C81E78;
+  --accent2: #961458;
+  --on-accent: #FFF4FB;
+  --field: #C81E78;
+  --on-field: #FFF4FB;
+  --field2: #F7D3E4;
+  --on-field2: #1A0F1C;
+}
+html[data-palette="editorial-magenta"] body[data-md-color-scheme="slate"] {
+  --bg: #100A12;
+  --bg2: #1F1020;
+  --surface: #211426;
+  --ink: #F8F0F7;
+  --ink2: #DFCFDF;
+  --muted: #B39FB5;
+  --line: #3A2840;
+  --line2: #66506D;
+  --accent: #F055A5;
+  --accent2: #FF8FCB;
+  --on-accent: #1B0A14;
+  --field: #F055A5;
+  --on-field: #1B0A14;
+  --field2: #3A1B30;
+  --on-field2: #FBE2F2;
+}
+
+/* Harbor Teal. */
+html[data-palette="harbor-teal"] {
+  --bg: #EDF3F4;
+  --bg2: #D2ECEA;
+  --surface: #F7FBFC;
+  --ink: #0A1A1D;
+  --ink2: #22383D;
+  --muted: #50666C;
+  --line: #BED3D6;
+  --line2: #143338;
+  --accent: #0B5E66;
+  --accent2: #08484F;
+  --on-accent: #F0FBFA;
+  --field: #0B5E66;
+  --on-field: #F0FBFA;
+  --field2: #BFE7E3;
+  --on-field2: #0A1A1D;
+}
+html[data-palette="harbor-teal"] body[data-md-color-scheme="slate"] {
+  --bg: #061013;
+  --bg2: #0A1D20;
+  --surface: #0E2529;
+  --ink: #EAF5F2;
+  --ink2: #C2D8D5;
+  --muted: #8FA9A8;
+  --line: #1E393D;
+  --line2: #3F6468;
+  --accent: #31C7B8;
+  --accent2: #7FE4D8;
+  --on-accent: #041412;
+  --field: #31C7B8;
+  --on-field: #041412;
+  --field2: #123B3D;
+  --on-field2: #D9F2EF;
+}
+
+/* Acid Lime explicit selector (same as default, so the picker can target it). */
+html[data-palette="acid-lime"] {
+  --bg: #EDF2EE;
+  --bg2: #E6F3D2;
+  --surface: #F8FBF5;
+  --ink: #0C1410;
+  --ink2: #25322B;
+  --muted: #526259;
+  --line: #C5D2C8;
+  --line2: #132019;
+  --accent: #0E2B1C;
+  --accent2: #173F2C;
+  --on-accent: #EAFBC9;
+  --field: #C6F432;
+  --on-field: #0E1507;
+  --field2: #DFF3B5;
+  --on-field2: #0C1410;
+}
+html[data-palette="acid-lime"] body[data-md-color-scheme="slate"] {
+  color-scheme: dark;
+  --bg: #080D0A;
+  --bg2: #101C13;
+  --surface: #121D16;
+  --ink: #F1F5E9;
+  --ink2: #CCD9C4;
+  --muted: #96AA98;
+  --line: #26382B;
+  --line2: #4C6653;
+  --accent: #C8F23A;
+  --accent2: #D7FA6A;
+  --on-accent: #0B1207;
+  --field: #C8F23A;
+  --on-field: #0B1207;
+  --field2: #24351A;
+  --on-field2: #E4F3D4;
+}
