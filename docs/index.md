@@ -43,7 +43,10 @@ hide:
       <span class="m-about-tab" aria-hidden="true"></span>
       <div class="section-head">
         <p class="label">About</p>
-        <h2 id="about-title" class="about-title"><span class="m-hl" aria-hidden="true"></span><span class="about-title-text highlight-swipe">I learn best when I'm sharing.</span></h2>
+        <h2 id="about-title" class="about-title">
+          <span class="about-title-line"><span class="m-hl" aria-hidden="true"></span><span class="about-title-text">I learn best when</span></span>
+          <span class="about-title-line"><span class="m-hl" aria-hidden="true"></span><span class="about-title-text">I'm sharing.</span></span>
+        </h2>
       </div>
       <p class="about-lead">I'm a Data &amp; AI Solution Architect with more than 15 years in software, cloud and data. The through-line is curiosity: try the thing, understand why it works, then explain it clearly enough that someone else can use it. Away from the keyboard I'm usually playing sports or planning the next trip.</p>
     </div>
